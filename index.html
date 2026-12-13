@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn With Sweta - All Subjects - Hindi English Odia Medium Notes</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0b0b0f;color:#fff}
+.topbar{background:#c9a227;color:#000;padding:8px;text-align:center;font-size:12px;font-weight:bold}
+.hero{padding:40px 15px 30px;text-align:center}
+.hero img{width:130px;height:130px;border-radius:50%;border:3px solid #c9a227;object-fit:cover}
+.hero h1{font-size:34px;margin-top:14px}.hero h1 span{color:#c9a227}
+.hero p{color:#bbb;margin-top:8px;line-height:1.5}
+.gold-btn{background:#c9a227;color:#000;padding:14px 28px;border:none;border-radius:30px;font-size:17px;font-weight:bold;margin-top:20px;cursor:pointer}
+.white-btn{background:#fff;color:#000;padding:12px 24px;border:none;border-radius:30px;font-size:15px;margin-top:12px;cursor:pointer}
+.container{max-width:850px;margin:auto;padding:20px 15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.card{background:#1a1a22;padding:24px;border-radius:16px;border:1px solid #2a2a35;cursor:pointer}
+.card h2{font-size:20px;margin:10px 0 5px}.card p{color:#aaa;font-size:14px}
+.card span{color:#c9a227;font-weight:bold;font-size:14px;display:block;margin-top:12px}
+.page{display:none;background:#fff;color:#111;max-width:850px;margin:20px auto;padding:22px;border-radius:16px}
+.page h2{color:#111;border-bottom:2px solid #c9a227;padding-bottom:10px;margin-bottom:15px}
+.demo{border:2px solid #28a745;background:#eaffef;padding:15px;border-radius:12px;margin:12px 0}
+.demo-notes{display:none;background:#fff;border:1px solid #ccc;padding:15px;border-radius:10px;margin-top:10px;color:#222;line-height:1.9;font-size:15px}
+.demo-notes h4{color:#0f2340;margin:18px 0 6px;border-bottom:1px solid #eee;padding-bottom:4px}
+.demo-notes img{width:100%;border-radius:12px;margin:10px 0}
+.demo-notes table{width:100%;border-collapse:collapse;margin:10px 0}.demo-notes td,.demo-notes th{border:1px solid #ddd;padding:8px;font-size:14px}.demo-notes th{background:#0f2340;color:#fff}
+.tip{background:#fff3cd;padding:12px;border-radius:10px;margin:10px 0;border-left:4px solid #c9a227}
+.sub{border:1px solid #ddd;padding:12px;border-radius:10px;margin:10px 0;background:#f9f9f9}
+.lock{border:1px solid #ddd;padding:15px;border-radius:12px;margin:12px 0;background:#fafafa}
+.lock p{color:#666;font-size:14px;margin-top:5px}.price{font-weight:bold;margin-top:8px}.price s{color:#999}
+.buy{background:#25D366;color:#fff;padding:11px;border:none;border-radius:8px;width:100%;margin-top:10px;font-size:15px;font-weight:bold;cursor:pointer}
+.freebtn{background:#28a745;color:#fff;padding:11px;border:none;border-radius:8px;width:100%;margin-top:10px;font-size:15px;cursor:pointer}
+.mockbtn{background:#6a1b9a;color:#fff;padding:11px;border:none;border-radius:8px;width:100%;margin-top:10px;font-size:15px;cursor:pointer}
+.back{background:#111;color:#fff;padding:9px 18px;border:none;border-radius:8px;cursor:pointer;margin-top:15px}
+footer{background:#111;text-align:center;padding:18px;color:#888;font-size:13px;margin-top:20px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="topbar">ALL SUBJECTS • HINDI + ENGLISH + ODIA • 1st CHAPTER FREE LONG + PHOTO • MOCK FREE • FULL ₹49</div>
+<div id="front"><div class="hero">
+<img src="IMG-20261109-WA0128.jpg">
+<h1>Learn With <span>Sweta</span></h1>
+<p>UGC NET / Class 10 / Class 10 Odia Medium / Class 12 / Graduation<br>ALL SUBJECTS - Hindi + English + Odia • PYQ & Mock Test</p>
+<button class="gold-btn" onclick="openShop()">🛍️ Shop Now - All Subjects Dekho →</button><br>
+<button class="white-btn" onclick="openShop()">FREE Notes + Mock Test Dekho</button>
+</div></div>
+<div class="container" id="shop" style="display:none">
+<h2 style="text-align:center">🛍️ Shop - Apna Course Chune</h2>
+<p style="text-align:center;color:#aaa;font-size:14px;margin:8px 0 20px">Har course me ALL SUBJECTS ka 1st Chapter FREE hai</p>
+<div class="grid">
+<div class="card" onclick="openPage('net')"><div style="font-size:32px">🎯</div><h2>UGC NET / JRF</h2><p>All 10 Topics - Paper 1 + Paper 2</p><span>View Course →</span></div>
+<div class="card" onclick="openPage('c10')"><div style="font-size:32px">📚</div><h2>Class 10 - All Subjects</h2><p>Maths, Science, SST, Hindi, English, Sanskrit</p><span>View Course →</span></div>
+<div class="card" onclick="openPage('odia10')"><div style="font-size:32px">🌾</div><h2>Class 10 Odia Medium - All Subjects</h2><p>Ganita, Bigyana, Samajika Bigyana, Odia, English, Hindi, Sanskrit - Poora Odia Me</p><span>View Course →</span></div>
+<div class="card" onclick="openPage('c12')"><div style="font-size:32px">📖</div><h2>Class 12 - All Subjects</h2><p>Arts, Commerce, Science - All Subjects</p><span>View Course →</span></div>
+<div class="card" onclick="openPage('grad')"><div style="font-size:32px">🎓</div><h2>Graduation - All Subjects</h2><p>BA, BSc, BCom - All Subjects</p><span>View Course →</span></div>
+</div>
+<button class="white-btn" onclick="goFront()">← Back to Front Page</button>
+</div>
+
+<!-- NET -->
+<div class="page" id="net">
+<h2>🎯 UGC NET - All Subjects</h2>
+<div class="demo"><h3>✅ FREE - Paper 1 ke 10 Topics LONG</h3><button class="freebtn" onclick="toggleNote('netNote')">10 Topics Padho →</button><div class="demo-notes" id="netNote">
+<p><b>1. Teaching:</b> Teaching = Teacher + Student + Content. Best = Reflective.<br><b>2. Research:</b> Research = Khoj. Hypothesis = Anumaan. Thesis - Intro, Review, Method, Result, Conclusion.<br><b>3. Comprehension:</b> Pehle Q padho, fir Passage. Answer passage me hi hai.<br><b>4. Communication:</b> Sender, Message, Medium, Receiver, Feedback. Best = Two-Way.<br><b>5. Maths Reasoning:</b> Series 2,4,8,16,? = 32. Coding A=1, B=2...<br><b>6. Logical:</b> Syllogism - Sab, Kuch, Koi nahi. Diagram banao.<br><b>7. Data Interpretation:</b> Table, Graph, Pie-Chart. Percentage = Bhag/Kul x 100.<br><b>8. ICT:</b> CPU = Dimag, RAM = Temporary, WWW = Tim Berners Lee.<br><b>9. Environment:</b> CO2 se Global Warming. Ozone UV se bachati hai. Montreal Protocol.<br><b>10. Higher Education:</b> UGC 1956, NEP 2020 - 5+3+3+4.</p>
+</div></div>
+<div class="demo"><h3>📝 FREE MOCK TEST</h3><button class="mockbtn" onclick="toggleNote('netMock')">Mock Do →</button><div class="demo-notes" id="netMock"><p><b>Q1.</b> Best level? A) Memory B) Understanding C) Reflective <b>Ans: C</b></p><p><b>Q2.</b> UGC kab? A) 1956 B) 1950 <b>Ans: A</b></p><p><b>Q3.</b> WWW janak? A) Tim Berners Lee <b>Ans: A</b></p><p><b>Q4.</b> 2,4,8,16,? A) 32 <b>Ans: 32</b></p><p><b>Q5.</b> NEP 2020? A) 5+3+3+4 <b>Ans: A</b></p></div></div>
+<div class="lock"><h3>🔒 NET Full Notes - All Subjects + Mock + PYQ</h3><div class="price">₹49 <s>₹199</s></div><button class="buy" onclick="buyNow('UGC NET Full Notes')">Buy Now →</button></div>
+<button class="back" onclick="goShop()">← Back to Shop</button>
+</div>
+
+<!-- CLASS 10 ALL SUBJECTS -->
+<div class="page" id="c10">
+<h2>📚 Class 10 - ALL SUBJECTS - 1st Chapter FREE LONG</h2>
+<div class="demo"><h3>✅ FREE - Sabhi Subjects ka 1st Chapter</h3><button class="freebtn" onclick="toggleNote('c10Note')">All Subjects Padho →</button><div class="demo-notes" id="c10Note">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80">
+<div class="sub"><h4>1. Maths - Real Numbers</h4><p><b>Hindi:</b> HCF x LCM = Pehli x Dusri. 12 aur 18 ka HCF=6, LCM=36. Euclid - a=bq+r. √2 Irrational hai. Board me 6 marks pakke.<br><b>English:</b> HCF x LCM = First x Second. HCF of 12 and 18 = 6, LCM = 36. Euclid - a=bq+r. √2 is Irrational.</p></div>
+<div class="sub"><h4>2. Science Physics - Light</h4><p><b>Hindi:</b> Prakash seedhi rekha me jata hai. Mirror Formula 1/v+1/u=1/f. V=IR Ohm's Law. Samtal aaine me seedha pratibimb.<br><b>English:</b> Light travels in straight line. Mirror Formula 1/v+1/u=1/f. V=IR Ohm's Law.</p></div>
+<div class="sub"><h4>3. Science Chemistry - Chemical Reaction</h4><p><b>Hindi:</b> Chemical Reaction me naya padarth banta hai. Example - Fe + CuSO4 -> FeSO4 + Cu. Santulan karna seekho.<br><b>English:</b> In Chemical Reaction new substance is formed. Example - Fe + CuSO4 -> FeSO4 + Cu. Learn balancing.</p></div>
+<div class="sub"><h4>4. Science Biology - Life Process</h4><p><b>Hindi:</b> Photosynthesis - CO2 + Paani -> Glucose + Oxygen. Heart ke 4 chamber. Manushya ka pachan - Muh, Pet, Aant.<br><b>English:</b> Photosynthesis - CO2 + Water -> Glucose + Oxygen. Heart has 4 chambers. Human digestion - Mouth, Stomach, Intestine.</p></div>
+<div class="sub"><h4>5. SST History - Nationalism in India</h4><p><b>Hindi:</b> Jallianwala 1919, Asahayog 1920, Dandi March 1930, Quit India 1942, Azadi 1947. Gandhiji ne netritva kiya.<br><b>English:</b> Jallianwala 1919, Non-Cooperation 1920, Dandi March 1930, Quit India 1942, Independence 1947.</p></div>
+<div class="sub"><h4>6. SST Geography - Resources</h4><p><b>Hindi:</b> Resources 2 prakar - Natural aur Human. Mitti ke prakar - Alluvial, Black, Red, Laterite. Paani bachana zaroori hai.<br><b>English:</b> Resources 2 types - Natural and Human. Soil types - Alluvial, Black, Red, Laterite. Save water.</p></div>
+<div class="sub"><h4>7. SST Civics - Power Sharing</h4><p><b>Hindi:</b> Loktantra me satta baanti jaati hai - Kendra, Rajya, Local. Belgium aur Sri Lanka ka example.<br><b>English:</b> In Democracy power is shared - Centre, State, Local. Example Belgium and Sri Lanka.</p></div>
+<div class="sub"><h4>8. SST Economics - Development</h4><p><b>Hindi:</b> Vikas ka matlab sirf paisa nahi, Shiksha, Swasthya bhi. Per Capita Income = Kul Aay / Jansankhya.<br><b>English:</b> Development means not only money, Education, Health also. Per Capita Income = Total Income / Population.</p></div>
+<div class="sub"><h4>9. Hindi - Vyakaran + Sparsh</h4><p><b>Hindi:</b> Sandhi - Swar, Vyanjan, Visarg. Samas - 6 prakar. Kaarak - 8. Sparsh me - Sakhi, Meera ke pad.<br><b>English:</b> Sandhi - 3 types, Samas - 6 types, Kaarak - 8.</p></div>
+<div class="sub"><h4>10. English - First Flight</h4><p><b>Hindi:</b> Lesson 1 - A Letter to God - Lencho ne bhagwan ko chitthi likhi. Grammar - Tenses, Voice.<br><b>English:</b> Lesson 1 - A Letter to God - Lencho wrote letter to God. Grammar - Tenses, Voice.</p></div>
+<div class="sub"><h4>11. Sanskrit</h4><p><b>Hindi:</b> Sandhi, Samas, Kaarak, Dhatu Roop. Shlok yaad karo.<br><b>English:</b> Sandhi, Samas, Kaarak, Dhatu Roop. Learn Shloka.</p></div>
+</div></div>
+<div class="demo"><h3>📝 FREE MOCK TEST - Class 10 All Subjects</h3><button class="mockbtn" onclick="toggleNote('c10Mock')">Mock Do →</button><div class="demo-notes" id="c10Mock"><p><b>Q1 Maths.</b> 12,18 HCF? A) 6 <b>Ans: 6</b></p><p><b>Q2 Science.</b> V=IR kis ka niyam? A) Ohm <b>Ans: Ohm</b></p><p><b>Q3 History.</b> Jallianwala kab? A) 1919 <b>Ans: 1919</b></p><p><b>Q4 Geography.</b> Black mitti kahan? A) Maharashtra <b>Ans: Maharashtra</b></p><p><b>Q5 English.</b> A Letter to God kisne likha? A) Lencho <b>Ans: Lencho ki kahani</b></p><p><b>Q6 Civics.</b> Power Sharing kahan? A) Belgium <b>Ans: Belgium</b></p><p><b>Q7 Economics.</b> Per Capita = ? A) Kul Aay / Jansankhya <b>Ans: A</b></p></div></div>
+<div class="lock"><h3>🔒 Class 10 Full Notes - ALL SUBJECTS</h3><p>Maths, Science, SST, Hindi, English, Sanskrit - Full Detailed</p><div class="price">₹49 <s>₹199</s></div><button class="buy" onclick="buyNow('Class 10 Full Notes All Subjects')">Buy Now →</button></div>
+<button class="back" onclick="goShop()">← Back to Shop</button>
+</div>
+
+<!-- ODIA MEDIUM ALL SUBJECTS -->
+<div class="page" id="odia10">
+<h2>🌾 Class 10 Odia Medium - ALL SUBJECTS - Poora Odia Me FREE</h2>
+<div class="demo"><h3>✅ FREE - Sabhi Subjects ka 1st Chapter - Odia Me</h3><button class="freebtn" onclick="toggleNote('odiaNote')">All Subjects Odia Me Padho →</button><div class="demo-notes" id="odiaNote">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80">
+<div class="sub"><h4>1. Ganita / ଗଣିତ - Bastaba Sankhya / ବାସ୍ତବ ସଂଖ୍ୟା</h4><p><b>Odia:</b> ବାସ୍ତବ ସଂଖ୍ୟା = ପ୍ରାକୃତିକ, ପୂର୍ଣ୍ଣ, ପୂର୍ଣ୍ଣାଙ୍କ, ପରିମେୟ, ଅପରିମେୟ। HCF x LCM = ପ୍ରଥମ x ଦ୍ଵିତୀୟ। 12 ଆଉ 18 ର HCF=6, LCM=36। Euclid - a=bq+r। √2 ଅପରିମେୟ। Board ରେ 6 ମାର୍କ ପକ୍କା।<br><b>Hindi:</b> Real Numbers = Natural, Whole, Integer, Rational, Irrational. HCF x LCM = Pehli x Dusri.</p></div>
+<div class="sub"><h4>2. Bigyana - Padartha Bigyana / ବିଜ୍ଞାନ - ପଦାର୍ଥ ବିଜ୍ଞାନ - Aloka / ଆଲୋକ</h4><p><b>Odia:</b> ଆଲୋକ ସିଧା ରେଖାରେ ଯାଏ। ଆଇନାର ସୂତ୍ର 1/v+1/u=1/f। V=IR Ohm ଙ୍କ ନିୟମ। ସମତଳ ଆଇନାରେ ସିଧା ପ୍ରତିବିମ୍ବ।<br><b>Hindi:</b> Prakash seedhi rekha me jata hai. Mirror Formula 1/v+1/u=1/f. V=IR.</p></div>
+<div class="sub"><h4>3. Bigyana - Rasayana Bigyana / ରସାୟନ - Rasayanika Pratrikriya</h4><p><b>Odia:</b> ରାସାୟନିକ ପ୍ରତିକ୍ରିୟାରେ ନୂଆ ପଦାର୍ଥ ବନେ। ଉଦାହରଣ - Fe + CuSO4 -> FeSO4 + Cu। ସନ୍ତୁଳନ କରିବା ଶିଖ।<br><b>Hindi:</b> Chemical Reaction me naya padarth banta hai. Fe + CuSO4 -> FeSO4 + Cu.</p></div>
+<div class="sub"><h4>4. Bigyana - Jiba Bigyana / ଜୀବ ବିଜ୍ଞାନ - Jiba Prakriya</h4><p><b>Odia:</b> ସାଲୋକସଂଶ୍ଳେଷଣ - CO2 + ପାଣି -> Glucose + Oxygen। ହୃଦୟର 4 ପ୍ରକୋଷ୍ଠ। ମଣିଷ ହଜମ - ପାଟି, ପେଟ, ଅନ୍ତ।<br><b>Hindi:</b> Photosynthesis - CO2 + Paani -> Glucose + Oxygen. Heart ke 4 chamber.</p></div>
+<div class="sub"><h4>5. Samajika Bigyana - Itihasa / ଇତିହାସ - Jatiya Andolana</h4><p><b>Odia:</b> ଜାଲିଆନୱାଲା ବାଗ୍ 1919, ଅସହଯୋଗ 1920, ଦାଣ୍ଡି ଯାତ୍ରା 1930, ଭାରତ ଛାଡ଼ 1942, ଆଜାଦୀ 1947। ଗାନ୍ଧୀଜୀ ନେତୃତ୍ଵ ନେଇଥିଲେ।<br><b>Hindi:</b> Jallianwala 1919, Asahayog 1920, Dandi 1930, Quit India 1942, Azadi 1947.</p></div>
+<div class="sub"><h4>6. Samajika Bigyana - Bhugola / ଭୂଗୋଳ - Sampada</h4><p><b>Odia:</b> ସମ୍ପଦ 2 ପ୍ରକାର - ପ୍ରାକୃତିକ ଆଉ ମାନବ। ମାଟିର ପ୍ରକାର - ପଟୁ, କଳା, ଲାଲ୍, ଲାଟେରାଇଟ୍। ପାଣି ବଞ୍ଚାଇବା ଜରୁରୀ।<br><b>Hindi:</b> Resources 2 prakar - Natural aur Human. Mitti - Alluvial, Black, Red, Laterite.</p></div>
+<div class="sub"><h4>7. Samajika Bigyana - Rajaniti Bigyana / ରାଜନୀତି - Kshamata Bantana</h4><p><b>Odia:</b> ଗଣତନ୍ତ୍ରରେ କ୍ଷମତା ବଣ୍ଟାଯାଏ - କେନ୍ଦ୍ର, ରାଜ୍ୟ, ସ୍ଥାନୀୟ। ବେଲଜିୟମ୍ ଆଉ ଶ୍ରୀଲଙ୍କା ଉଦାହରଣ।<br><b>Hindi:</b> Loktantra me satta baanti jaati hai - Kendra, Rajya, Local. Belgium, Sri Lanka example.</p></div>
+<div class="sub"><h4>8. Samajika Bigyana - Arthaniti / ଅର୍ଥନୀତି - Bikasa</h4><p><b>Odia:</b> ବିକାଶ ମାନେ କେବଳ ଟଙ୍କା ନୁହେଁ, ଶିକ୍ଷା, ସ୍ଵାସ୍ଥ୍ୟ ବି। ମୁଣ୍ଡ ପିଛା ଆୟ = ମୋଟ ଆୟ / ଜନସଂଖ୍ୟା।<br><b>Hindi:</b> Vikas matlab sirf paisa nahi, Shiksha, Swasthya bhi. Per Capita = Kul Aay / Jansankhya.</p></div>
+<div class="sub"><h4>9. Odia / ଓଡ଼ିଆ - Vyakaran + Sahitya</h4><p><b>Odia:</b> ସନ୍ଧି - ସ୍ଵର, ବ୍ୟଞ୍ଜନ, ବିସର୍ଗ। ସମାସ - 6 ପ୍ରକାର। କାରକ - 8। ସାହିତ୍ୟ - ଫକୀରମୋହନ, ଗୋପବନ୍ଧୁ, ମଧୁସୂଦନ। ରଚନା - ପ୍ରବନ୍ଧ, ପତ୍ର ଲେଖା।<br><b>Hindi:</b> Sandhi - Swar, Vyanjan, Visarg. Samas - 6 prakar. Kaarak - 8.</p></div>
+<div class="sub"><h4>10. English - First Flight</h4><p><b>Odia:</b> Lesson 1 - A Letter to God - Lencho ଭଗବାନଙ୍କୁ ଚିଠି ଲେଖିଲେ। Grammar - Tenses, Voice।<br><b>Hindi:</b> Lesson 1 - A Letter to God - Lencho ne bhagwan ko chitthi likhi.</p></div>
+<div class="sub"><h4>11. Hindi - Vyakaran</h4><p><b>Odia:</b> ସନ୍ଧି, ସମାସ, କାରକ। ସ୍ପର୍ଶ - ସଖୀ, ମୀରାଙ୍କ ପଦ।<br><b>Hindi:</b> Sandhi, Samas, Kaarak. Sparsh - Sakhi, Meera ke pad.</p></div>
+<div class="sub"><h4>12. Sanskrit / ସଂସ୍କୃତ</h4><p><b>Odia:</b> ସନ୍ଧି, ସମାସ, କାରକ, ଧାତୁ ରୂପ। ଶ୍ଳୋକ ମନେ ରଖ।<br><b>Hindi:</b> Sandhi, Samas, Kaarak, Dhatu Roop. Shlok yaad karo.</p></div>
+</div></div>
+<div class="demo"><h3>📋 FREE - BSE Odisha Question Pattern</h3><button class="mockbtn" onclick="toggleNote('odiaPat')">Pattern Dekho →</button><div class="demo-notes" id="odiaPat"><table><tr><th>Subject</th><th>Marks</th><th>Pattern</th></tr><tr><td>Ganita</td><td>100</td><td>MCQ 20 + Short 30 + Long 50</td></tr><tr><td>Bigyana</td><td>100</td><td>MCQ 20 + Short 30 + Long 50</td></tr><tr><td>Samajika Bigyana</td><td>100</td><td>MCQ 20 + Short 30 + Long 50</td></tr><tr><td>Odia</td><td>100</td><td>MCQ 20 + Vyakaran 30 + Rachana 50</td></tr><tr><td>English</td><td>100</td><td>MCQ 20 + Grammar 30 + Writing 50</td></tr><tr><td>Hindi / Sanskrit</td><td>100</td><td>MCQ 20 + Vyakaran 30 + Rachana 50</td></tr></table><p><b>Odia:</b> ପ୍ରତି ବିଷୟରେ 100 ମାର୍କ। ସମୟ 2.5 ଘଣ୍ଟା।</p></div></div>
+<div class="demo"><h3>📝 FREE MOCK TEST - Odia Medium All Subjects</h3><button class="mockbtn" onclick="toggleNote('odiaMock')">Mock Do →</button><div class="demo-notes" id="odiaMock">
+<p><b>Q1 Ganita:</b> 12,18 HCF? A) 3 B) 6 C) 12 D) 36 <b>Ans: B) 6</b></p>
+<p><b>Q2 Bigyana:</b> Mirror Formula? A) 1/v+1/u=1/f <b>Ans: A</b></p>
+<p><b>Q3 Itihasa:</b> Jallianwala kab? A) 1919 <b>Ans: 1919</b></p>
+<p><b>Q4 Bhugola:</b> Black mitti kahan? A) Maharashtra <b>Ans: Maharashtra</b></p>
+<p><b>Q5 Rajaniti:</b> Power Sharing example? A) Belgium <b>Ans: Belgium</b></p>
+<p><b>Q6 Arthaniti:</b> Per Capita = ? A) Kul Aay / Jansankhya <b>Ans: A</b></p>
+<p><b>Q7 Odia:</b> Sandhi kitne prakar? A) 3 <b>Ans: 3</b></p>
+<p><b>Q8 English:</b> A Letter to God - Lencho ne kisko chitthi likhi? A) God <b>Ans: God</b></p>
+</div></div>
+<div class="lock"><h3>🔒 Class 10 Odia Medium Full Notes - ALL SUBJECTS - Poora Odia Me</h3><p>Ganita, Bigyana, Samajika Bigyana, Odia, English, Hindi, Sanskrit - Full Detailed + Mock + PYQ</p><div class="price">₹49 <s>₹199</s></div><button class="buy" onclick="buyNow('Class 10 Odia Medium Full Notes All Subjects')">Buy Now →</button></div>
+<button class="back" onclick="goShop()">← Back to Shop</button>
+</div>
+
+<!-- CLASS 12 -->
+<div class="page" id="c12">
+<h2>📖 Class 12 - ALL SUBJECTS</h2>
+<div class="demo"><h3>✅ FREE - All Subjects 1st Chapter</h3><button class="freebtn" onclick="toggleNote('c12Note')">All Subjects Padho →</button><div class="demo-notes" id="c12Note">
+<p><b>History:</b> Harappan 2600-1900 BCE, Lothal Dockyard.<br><b>Pol Sci:</b> Maulik Adhikar Art 12-35, DPSP 36-51.<br><b>Geography:</b> Human Geography, Population.<br><b>Economics:</b> Law of Demand - Price up, Demand down.<br><b>Business:</b> Management 5 kaam - Planning, Organising, Staffing, Directing, Controlling.<br><b>Accountancy:</b> Final Accounts - Trading, P&L, Balance Sheet.<br><b>Biology:</b> Mendel 3 niyam.<br><b>Physics:</b> Electrostatics, Current.<br><b>Chemistry:</b> Solutions, Electrochemistry.<br><b>Hindi:</b> Aadi Kaal, Bhakti Kaal.<br><b>English:</b> The Last Lesson, Lost Spring.</p>
+</div></div>
+<div class="demo"><h3>📝 FREE MOCK TEST</h3><button class="mockbtn" onclick="toggleNote('c12Mock')">Mock Do →</button><div class="demo-notes" id="c12Mock"><p><b>Q1.</b> Harappa kab? A) 1921 <b>Ans: 1921</b></p><p><b>Q2.</b> Lothal? A) Dockyard <b>Ans: Dockyard</b></p><p><b>Q3.</b> Maulik Adhikar? A) 12-35 <b>Ans: 12-35</b></p><p><b>Q4.</b> Marketing 4P? A) Product, Price, Place, Promotion <b>Ans: A</b></p><p><b>Q5.</b> Mendel niyam? A) 3 <b>Ans: 3</b></p></div></div>
+<div class="lock"><h3>🔒 Class 12 Full Notes - ALL SUBJECTS</h3><div class="price">₹49 <s>₹199</s></div><button class="buy" onclick="buyNow('Class 12 Full Notes All Subjects')">Buy Now →</button></div>
+<button class="back" onclick="goShop()">← Back to Shop</button>
+</div>
+
+<!-- GRADUATION -->
+<div class="page" id="grad">
+<h2>🎓 Graduation - ALL SUBJECTS</h2>
+<div class="demo"><h3>✅ FREE - All Subjects 1st Chapter</h3><button class="freebtn" onclick="toggleNote('gradNote')">All Subjects Padho →</button><div class="demo-notes" id="gradNote">
+<p><b>BA Hindi:</b> Aadi Kaal, Bhakti Kaal, Tulsidas, Premchand - Godan.<br><b>BA History:</b> Maurya - Chandragupta, Ashoka. Mughal - Babar 1526.<br><b>BA Pol Sci:</b> Liberty, Equality, Justice - Samvidhan ki aatma.<br><b>BA Economics:</b> Demand, Supply, GDP.<br><b>BSc Physics:</b> Newton 3 niyam.<br><b>BSc Chemistry:</b> Periodic Table 118 tatva. Acid pH <7, Base >7.<br><b>BSc Maths:</b> Calculus, Algebra.<br><b>BSc Botany/Zoology:</b> Cell, Photosynthesis, Human Body.<br><b>BCom:</b> Final Accounts - Trading, P&L, Balance Sheet. RBI - Central Bank.<br><b>BCom Business Law:</b> Contract Act.</p>
+</div></div>
+<div class="demo"><h3>📝 FREE MOCK TEST</h3><button class="mockbtn" onclick="toggleNote('gradMock')">Mock Do →</button><div class="demo-notes" id="gradMock"><p><b>Q1.</b> Prithviraj Raso? A) Chand Bardai <b>Ans: Chand Bardai</b></p><p><b>Q2.</b> Bhakti Kaal? A) Swarn Yug <b>Ans: Swarn Yug</b></p><p><b>Q3.</b> Godan? A) Premchand <b>Ans: Premchand</b></p><p><b>Q4.</b> Newton niyam? A) 3 <b>Ans: 3</b></p><p><b>Q5.</b> RBI? A) Central Bank <b>Ans: Central Bank</b></p></div></div>
+<div class="lock"><h3>🔒 Graduation Full Notes - ALL SUBJECTS</h3><div class="price">₹49 <s>₹199</s></div><button class="buy" onclick="buyNow('Graduation Full Notes All Subjects')">Buy Now →</button></div>
+<button class="back" onclick="goShop()">← Back to Shop</button>
+</div>
+<footer>© 2026 Learn With Sweta • All Subjects • Hindi + English + Odia • 1st Chapter FREE • Mock FREE • Full ₹49 • WhatsApp: 7077073725</footer>
+<script>
+function openShop(){document.getElementById('front').style.display='none';document.getElementById('shop').style.display='block';document.querySelectorAll('.page').forEach(p=>p.style.display='none');window.scrollTo(0,0);}
+function goFront(){document.getElementById('shop').style.display='none';document.querySelectorAll('.page').forEach(p=>p.style.display='none');document.getElementById('front').style.display='block';window.scrollTo(0,0);}
+function openPage(id){document.getElementById('front').style.display='none';document.getElementById('shop').style.display='none';document.querySelectorAll('.page').forEach(p=>p.style.display='none');document.getElementById(id).style.display='block';window.scrollTo(0,0);}
+function goShop(){document.querySelectorAll('.page').forEach(p=>p.style.display='none');document.getElementById('shop').style.display='block';window.scrollTo(0,0);}
+function toggleNote(id){let el=document.getElementById(id);el.style.display=el.style.display=='block'?'none':'block';}
+function buyNow(course){let num="917077073725";let msg="Hello Sweta! Mujhe "+course+" kharidna hai. Price ₹49 hai na? Payment kahan bheju?";window.open("https://wa.me/"+num+"?text="+encodeURIComponent(msg),"_blank");}
+</script>
+</body>
+</html>
